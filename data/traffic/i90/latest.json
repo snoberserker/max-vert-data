@@ -2,7 +2,7 @@
  "corridor": "i90",
  "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
  "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
- "collectedAt": "2026-11-28T14:18:43.321829+00:00",
+ "collectedAt": "2026-11-29T11:31:14.250196+00:00",
  "activeEvents": 7,
  "events": [
   {
@@ -15,19 +15,19 @@
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM RITZVILLE TO SR 904: No current information available.",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1795828227810
-  },
-  {
-   "type": "alert",
    "headline": "I-90 FROM SR 904 TO US 195: No current information available at this time.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1795875348870
+   "updated": 1795909169223
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM RITZVILLE TO SR 904: There is no current information available at this time.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1795909075500
   },
   {
    "type": "alert",
@@ -43,15 +43,15 @@
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1795875413570
+   "updated": 1795909161033
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: Bare and dry.",
+   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: There is no current information available at this time.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1795828182230
+   "updated": 1795909097567
   },
   {
    "type": "alert",

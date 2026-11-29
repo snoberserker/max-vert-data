@@ -1,103 +1,98 @@
 {
-  "collectedAt": "2026-11-28T11:31:16.788309+00:00",
+  "collectedAt": "2026-11-29T11:31:01.098960+00:00",
   "weekly": [
-    {
-      "skiing": 29,
-      "snowboarding": 8,
-      "week": "2026-08-28"
-    },
     {
       "skiing": 31,
       "snowboarding": 7,
       "week": "2026-08-29"
     },
     {
-      "skiing": 33,
+      "skiing": 34,
       "snowboarding": 9,
       "week": "2026-08-30"
     },
     {
-      "skiing": 37,
+      "skiing": 38,
       "snowboarding": 8,
       "week": "2026-08-31"
     },
     {
-      "skiing": 37,
+      "skiing": 38,
       "snowboarding": 9,
       "week": "2026-09-01"
     },
     {
-      "skiing": 41,
-      "snowboarding": 8,
+      "skiing": 43,
+      "snowboarding": 9,
       "week": "2026-09-02"
     },
     {
-      "skiing": 40,
-      "snowboarding": 7,
-      "week": "2026-09-03"
-    },
-    {
-      "skiing": 37,
-      "snowboarding": 7,
-      "week": "2026-09-04"
-    },
-    {
-      "skiing": 39,
-      "snowboarding": 8,
-      "week": "2026-09-05"
-    },
-    {
-      "skiing": 46,
-      "snowboarding": 9,
-      "week": "2026-09-06"
-    },
-    {
       "skiing": 41,
       "snowboarding": 8,
-      "week": "2026-09-07"
-    },
-    {
-      "skiing": 43,
-      "snowboarding": 8,
-      "week": "2026-09-08"
+      "week": "2026-09-03"
     },
     {
       "skiing": 38,
       "snowboarding": 8,
-      "week": "2026-09-09"
-    },
-    {
-      "skiing": 34,
-      "snowboarding": 8,
-      "week": "2026-09-10"
-    },
-    {
-      "skiing": 29,
-      "snowboarding": 7,
-      "week": "2026-09-11"
-    },
-    {
-      "skiing": 26,
-      "snowboarding": 7,
-      "week": "2026-09-12"
-    },
-    {
-      "skiing": 29,
-      "snowboarding": 8,
-      "week": "2026-09-13"
+      "week": "2026-09-04"
     },
     {
       "skiing": 41,
       "snowboarding": 8,
+      "week": "2026-09-05"
+    },
+    {
+      "skiing": 47,
+      "snowboarding": 9,
+      "week": "2026-09-06"
+    },
+    {
+      "skiing": 42,
+      "snowboarding": 9,
+      "week": "2026-09-07"
+    },
+    {
+      "skiing": 49,
+      "snowboarding": 8,
+      "week": "2026-09-08"
+    },
+    {
+      "skiing": 39,
+      "snowboarding": 8,
+      "week": "2026-09-09"
+    },
+    {
+      "skiing": 35,
+      "snowboarding": 9,
+      "week": "2026-09-10"
+    },
+    {
+      "skiing": 30,
+      "snowboarding": 7,
+      "week": "2026-09-11"
+    },
+    {
+      "skiing": 27,
+      "snowboarding": 8,
+      "week": "2026-09-12"
+    },
+    {
+      "skiing": 30,
+      "snowboarding": 8,
+      "week": "2026-09-13"
+    },
+    {
+      "skiing": 43,
+      "snowboarding": 9,
       "week": "2026-09-14"
     },
     {
-      "skiing": 51,
+      "skiing": 50,
       "snowboarding": 9,
       "week": "2026-09-15"
     },
     {
-      "skiing": 37,
+      "skiing": 38,
       "snowboarding": 9,
       "week": "2026-09-16"
     },
@@ -107,12 +102,12 @@
       "week": "2026-09-17"
     },
     {
-      "skiing": 39,
+      "skiing": 41,
       "snowboarding": 9,
       "week": "2026-09-18"
     },
     {
-      "skiing": 81,
+      "skiing": 84,
       "snowboarding": 15,
       "week": "2026-09-19"
     },
@@ -122,12 +117,12 @@
       "week": "2026-09-20"
     },
     {
-      "skiing": 78,
+      "skiing": 79,
       "snowboarding": 17,
       "week": "2026-09-21"
     },
     {
-      "skiing": 42,
+      "skiing": 44,
       "snowboarding": 12,
       "week": "2026-09-22"
     },
@@ -137,7 +132,7 @@
       "week": "2026-09-23"
     },
     {
-      "skiing": 26,
+      "skiing": 27,
       "snowboarding": 8,
       "week": "2026-09-24"
     },
@@ -147,22 +142,22 @@
       "week": "2026-09-25"
     },
     {
-      "skiing": 28,
+      "skiing": 29,
       "snowboarding": 9,
       "week": "2026-09-26"
     },
     {
-      "skiing": 32,
+      "skiing": 33,
       "snowboarding": 9,
       "week": "2026-09-27"
     },
     {
-      "skiing": 31,
+      "skiing": 33,
       "snowboarding": 8,
       "week": "2026-09-28"
     },
     {
-      "skiing": 27,
+      "skiing": 28,
       "snowboarding": 8,
       "week": "2026-09-29"
     },
@@ -172,22 +167,22 @@
       "week": "2026-09-30"
     },
     {
-      "skiing": 22,
+      "skiing": 23,
       "snowboarding": 8,
       "week": "2026-10-01"
     },
     {
-      "skiing": 21,
+      "skiing": 22,
       "snowboarding": 7,
       "week": "2026-10-02"
     },
     {
-      "skiing": 23,
+      "skiing": 24,
       "snowboarding": 7,
       "week": "2026-10-03"
     },
     {
-      "skiing": 26,
+      "skiing": 27,
       "snowboarding": 8,
       "week": "2026-10-04"
     },
@@ -202,32 +197,32 @@
       "week": "2026-10-06"
     },
     {
-      "skiing": 25,
+      "skiing": 26,
       "snowboarding": 7,
       "week": "2026-10-07"
     },
     {
-      "skiing": 22,
+      "skiing": 23,
       "snowboarding": 7,
       "week": "2026-10-08"
     },
     {
-      "skiing": 22,
+      "skiing": 23,
       "snowboarding": 7,
       "week": "2026-10-09"
     },
     {
-      "skiing": 26,
-      "snowboarding": 6,
+      "skiing": 27,
+      "snowboarding": 7,
       "week": "2026-10-10"
     },
     {
-      "skiing": 28,
-      "snowboarding": 7,
+      "skiing": 30,
+      "snowboarding": 8,
       "week": "2026-10-11"
     },
     {
-      "skiing": 25,
+      "skiing": 26,
       "snowboarding": 8,
       "week": "2026-10-12"
     },
@@ -242,12 +237,12 @@
       "week": "2026-10-14"
     },
     {
-      "skiing": 24,
+      "skiing": 25,
       "snowboarding": 8,
       "week": "2026-10-15"
     },
     {
-      "skiing": 21,
+      "skiing": 22,
       "snowboarding": 8,
       "week": "2026-10-16"
     },
@@ -257,18 +252,18 @@
       "week": "2026-10-17"
     },
     {
-      "skiing": 28,
-      "snowboarding": 8,
+      "skiing": 29,
+      "snowboarding": 9,
       "week": "2026-10-18"
-    },
-    {
-      "skiing": 25,
-      "snowboarding": 8,
-      "week": "2026-10-19"
     },
     {
       "skiing": 26,
       "snowboarding": 8,
+      "week": "2026-10-19"
+    },
+    {
+      "skiing": 27,
+      "snowboarding": 9,
       "week": "2026-10-20"
     },
     {
@@ -277,32 +272,32 @@
       "week": "2026-10-21"
     },
     {
-      "skiing": 24,
-      "snowboarding": 7,
+      "skiing": 25,
+      "snowboarding": 8,
       "week": "2026-10-22"
     },
     {
-      "skiing": 25,
-      "snowboarding": 8,
+      "skiing": 26,
+      "snowboarding": 9,
       "week": "2026-10-23"
-    },
-    {
-      "skiing": 28,
-      "snowboarding": 8,
-      "week": "2026-10-24"
     },
     {
       "skiing": 29,
       "snowboarding": 8,
+      "week": "2026-10-24"
+    },
+    {
+      "skiing": 30,
+      "snowboarding": 9,
       "week": "2026-10-25"
     },
     {
-      "skiing": 27,
+      "skiing": 28,
       "snowboarding": 9,
       "week": "2026-10-26"
     },
     {
-      "skiing": 26,
+      "skiing": 27,
       "snowboarding": 8,
       "week": "2026-10-27"
     },
@@ -312,13 +307,13 @@
       "week": "2026-10-28"
     },
     {
-      "skiing": 26,
+      "skiing": 27,
       "snowboarding": 8,
       "week": "2026-10-29"
     },
     {
-      "skiing": 24,
-      "snowboarding": 7,
+      "skiing": 25,
+      "snowboarding": 8,
       "week": "2026-10-30"
     },
     {
@@ -327,77 +322,77 @@
       "week": "2026-10-31"
     },
     {
-      "skiing": 30,
+      "skiing": 31,
       "snowboarding": 9,
       "week": "2026-11-01"
     },
     {
-      "skiing": 29,
+      "skiing": 30,
       "snowboarding": 9,
       "week": "2026-11-02"
     },
     {
-      "skiing": 28,
+      "skiing": 29,
       "snowboarding": 9,
       "week": "2026-11-03"
     },
     {
-      "skiing": 27,
+      "skiing": 28,
       "snowboarding": 10,
       "week": "2026-11-04"
     },
     {
-      "skiing": 28,
+      "skiing": 29,
       "snowboarding": 10,
       "week": "2026-11-05"
     },
     {
-      "skiing": 29,
+      "skiing": 30,
       "snowboarding": 11,
       "week": "2026-11-06"
     },
     {
-      "skiing": 31,
+      "skiing": 32,
       "snowboarding": 11,
       "week": "2026-11-07"
     },
     {
-      "skiing": 34,
-      "snowboarding": 12,
+      "skiing": 36,
+      "snowboarding": 13,
       "week": "2026-11-08"
     },
     {
-      "skiing": 33,
-      "snowboarding": 12,
+      "skiing": 34,
+      "snowboarding": 13,
       "week": "2026-11-09"
-    },
-    {
-      "skiing": 30,
-      "snowboarding": 11,
-      "week": "2026-11-10"
     },
     {
       "skiing": 31,
       "snowboarding": 11,
+      "week": "2026-11-10"
+    },
+    {
+      "skiing": 32,
+      "snowboarding": 12,
       "week": "2026-11-11"
     },
     {
-      "skiing": 33,
-      "snowboarding": 10,
+      "skiing": 34,
+      "snowboarding": 11,
       "week": "2026-11-12"
     },
     {
-      "skiing": 33,
+      "skiing": 34,
       "snowboarding": 12,
       "week": "2026-11-13"
     },
     {
-      "skiing": 36,
+      "skiing": 38,
       "snowboarding": 12,
       "week": "2026-11-14"
     },
     {
-      "skiing": 43,
+      "skiing": 45,
       "snowboarding": 13,
       "week": "2026-11-15"
     },
@@ -407,64 +402,69 @@
       "week": "2026-11-16"
     },
     {
-      "skiing": 36,
+      "skiing": 38,
       "snowboarding": 13,
       "week": "2026-11-17"
     },
     {
       "skiing": 38,
-      "snowboarding": 13,
+      "snowboarding": 14,
       "week": "2026-11-18"
     },
     {
-      "skiing": 38,
-      "snowboarding": 12,
+      "skiing": 39,
+      "snowboarding": 13,
       "week": "2026-11-19"
     },
     {
-      "skiing": 37,
+      "skiing": 39,
       "snowboarding": 13,
       "week": "2026-11-20"
     },
     {
-      "skiing": 41,
+      "skiing": 42,
       "snowboarding": 14,
       "week": "2026-11-21"
     },
     {
       "skiing": 46,
-      "snowboarding": 16,
+      "snowboarding": 15,
       "week": "2026-11-22"
     },
     {
-      "skiing": 41,
+      "skiing": 42,
       "snowboarding": 15,
       "week": "2026-11-23"
     },
     {
-      "skiing": 40,
+      "skiing": 42,
       "snowboarding": 15,
       "week": "2026-11-24"
     },
     {
-      "skiing": 39,
-      "snowboarding": 19,
+      "skiing": 41,
+      "snowboarding": 20,
       "week": "2026-11-25"
     },
     {
-      "skiing": 40,
+      "skiing": 41,
       "snowboarding": 15,
       "week": "2026-11-26"
     },
     {
-      "skiing": 46,
-      "snowboarding": 17,
+      "skiing": 48,
+      "snowboarding": 18,
       "week": "2026-11-27"
     },
     {
-      "skiing": 43,
+      "skiing": 52,
       "snowboarding": 17,
       "week": "2026-11-28"
+    },
+    {
+      "skiing": 44,
+      "snowboarding": 16,
+      "week": "2026-11-29"
     }
   ]
 }
