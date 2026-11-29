@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T00:48:36Z",
+  "collectedAt": "2026-11-29T06:36:27Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
@@ -133,13 +133,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kelowna",
-      "issuedAt": "2026-11-28T23:00:00Z",
+      "issuedAt": "2026-11-29T06:07:00Z",
       "periods": [
         {
           "name": "Tonight",
           "daytime": false,
-          "summary": "Partly cloudy",
-          "detail": "Partly cloudy. Low zero.",
+          "summary": "Mainly cloudy",
+          "detail": "Mainly cloudy. Fog patches. Low zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -149,7 +149,7 @@
           "name": "Sunday",
           "daytime": true,
           "summary": "Chance of rain showers or flurries",
-          "detail": "Cloudy. 30 percent chance of rain showers or flurries in the afternoon. High plus 3.",
+          "detail": "Cloudy. 30 percent chance of rain showers or flurries in the afternoon. Fog patches dissipating in the morning. High plus 3.",
           "temperature": 3,
           "unit": "C",
           "precipitation": null,
