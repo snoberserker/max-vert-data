@@ -2,7 +2,7 @@
  "corridor": "i90",
  "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
  "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
- "collectedAt": "2026-11-29T11:31:14.250196+00:00",
+ "collectedAt": "2026-11-29T14:18:35.037419+00:00",
  "activeEvents": 7,
  "events": [
   {
@@ -15,11 +15,11 @@
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM SR 904 TO US 195: No current information available at this time.",
+   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and dry.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1795909169223
+   "updated": 1795953830077
   },
   {
    "type": "alert",
@@ -31,6 +31,14 @@
   },
   {
    "type": "alert",
+   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1795957648637
+  },
+  {
+   "type": "alert",
    "headline": "The westbound Winchester rest area on I90 at milepost 161.83 will be closed for maintenance until further notice.",
    "road": "I-90",
    "direction": "Westbound",
@@ -39,19 +47,11 @@
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM US195 TO BROADWAY: There is no current information available at this time.",
+   "headline": "I-90 FROM SR 904 TO US 195: The road is bare and dry.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1795909161033
-  },
-  {
-   "type": "alert",
-   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: There is no current information available at this time.",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1795909097567
+   "updated": 1795960506567
   },
   {
    "type": "alert",
