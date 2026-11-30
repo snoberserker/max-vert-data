@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-11-29T14:18:18.726343+00:00",
-  "date": "2026-11-29",
+  "collectedAt": "2026-11-30T11:31:12.345737+00:00",
+  "date": "2026-11-30",
   "points": [
     {
       "label": "Mammoth Mountain, CA",
@@ -9,64 +9,64 @@
       "office": "HNX",
       "periods": [
         {
-          "name": "Today",
-          "pop": 71,
-          "short": "Light Snow",
-          "tempF": 36
-        },
-        {
-          "name": "Tonight",
-          "pop": 87,
+          "name": "Overnight",
+          "pop": 96,
           "short": "Light Snow",
           "tempF": 28
         },
         {
           "name": "Monday",
-          "pop": 60,
-          "short": "Chance Light Snow then Partly Sunny",
-          "tempF": 36
+          "pop": 65,
+          "short": "Light Snow",
+          "tempF": 35
         },
         {
           "name": "Monday Night",
-          "pop": 63,
-          "short": "Light Snow",
+          "pop": 86,
+          "short": "Light Snow Likely",
           "tempF": 24
         },
         {
           "name": "Tuesday",
-          "pop": 69,
-          "short": "Light Snow",
-          "tempF": 28
+          "pop": 88,
+          "short": "Light Snow Likely",
+          "tempF": 30
         },
         {
           "name": "Tuesday Night",
-          "pop": 62,
-          "short": "Light Snow",
-          "tempF": 22
+          "pop": 70,
+          "short": "Light Snow Likely",
+          "tempF": 24
         },
         {
           "name": "Wednesday",
-          "pop": 6,
-          "short": "Mostly Sunny",
+          "pop": 7,
+          "short": "Partly Sunny",
           "tempF": 29
         },
         {
           "name": "Wednesday Night",
-          "pop": 3,
-          "short": "Partly Cloudy",
+          "pop": 1,
+          "short": "Mostly Clear",
           "tempF": 19
         },
         {
           "name": "Thursday",
-          "pop": 18,
-          "short": "Partly Sunny then Slight Chance Light Snow",
-          "tempF": 33
+          "pop": 31,
+          "short": "Partly Sunny then Chance Light Snow",
+          "tempF": 32
         },
         {
           "name": "Thursday Night",
-          "pop": 37,
-          "short": "Chance Light Snow",
-          "tempF": 21
+          "pop": 70,
+          "short": "Light Snow Likely",
+          "tempF": 22
+        },
+        {
+          "name": "Friday",
+          "pop": 84,
+          "short": "Light Snow",
+          "tempF": 26
         }
       ]
     },
@@ -77,64 +77,64 @@
       "office": "BOU",
       "periods": [
         {
-          "name": "Today",
-          "pop": 0,
-          "short": "Sunny",
-          "tempF": 38
-        },
-        {
-          "name": "Tonight",
+          "name": "Overnight",
           "pop": 0,
           "short": "Mostly Clear",
-          "tempF": 17
+          "tempF": 16
         },
         {
           "name": "Monday",
-          "pop": 5,
-          "short": "Sunny",
+          "pop": 8,
+          "short": "Mostly Sunny",
           "tempF": 39
         },
         {
           "name": "Monday Night",
-          "pop": 5,
+          "pop": 8,
           "short": "Partly Cloudy",
-          "tempF": 16
-        },
-        {
-          "name": "Tuesday",
-          "pop": 0,
-          "short": "Mostly Sunny",
-          "tempF": 42
-        },
-        {
-          "name": "Tuesday Night",
-          "pop": 3,
-          "short": "Partly Cloudy",
-          "tempF": 15
-        },
-        {
-          "name": "Wednesday",
-          "pop": 58,
-          "short": "Partly Sunny then Snow Showers Likely",
-          "tempF": 41
-        },
-        {
-          "name": "Wednesday Night",
-          "pop": 58,
-          "short": "Snow Showers Likely",
           "tempF": 18
         },
         {
+          "name": "Tuesday",
+          "pop": 2,
+          "short": "Mostly Sunny",
+          "tempF": 44
+        },
+        {
+          "name": "Tuesday Night",
+          "pop": 0,
+          "short": "Mostly Clear",
+          "tempF": 16
+        },
+        {
+          "name": "Wednesday",
+          "pop": 66,
+          "short": "Partly Sunny then Snow Showers Likely",
+          "tempF": 43
+        },
+        {
+          "name": "Wednesday Night",
+          "pop": 78,
+          "short": "Snow Showers",
+          "tempF": 20
+        },
+        {
           "name": "Thursday",
-          "pop": 23,
-          "short": "Slight Chance Snow Showers then Partly Sunny",
+          "pop": 46,
+          "short": "Chance Snow Showers then Partly Sunny",
           "tempF": 39
         },
         {
           "name": "Thursday Night",
+          "pop": 6,
+          "short": "Partly Cloudy",
+          "tempF": 15
+        },
+        {
+          "name": "Friday",
           "pop": 18,
-          "short": "Partly Cloudy then Slight Chance Snow Showers",
-          "tempF": 16
+          "short": "Partly Sunny then Slight Chance Snow Showers",
+          "tempF": 43
         }
       ]
     },
@@ -145,64 +145,64 @@
       "office": "SLC",
       "periods": [
         {
-          "name": "Today",
-          "pop": 1,
-          "short": "Mostly Sunny",
-          "tempF": 36
-        },
-        {
-          "name": "Tonight",
-          "pop": 13,
-          "short": "Partly Cloudy",
+          "name": "Overnight",
+          "pop": 36,
+          "short": "Chance Light Snow",
           "tempF": 29
         },
         {
           "name": "Monday",
-          "pop": 28,
-          "short": "Chance Light Snow",
+          "pop": 37,
+          "short": "Chance Light Snow then Mostly Cloudy",
           "tempF": 33
         },
         {
           "name": "Monday Night",
-          "pop": 78,
+          "pop": 87,
           "short": "Light Snow",
           "tempF": 28
         },
         {
           "name": "Tuesday",
-          "pop": 78,
+          "pop": 87,
           "short": "Light Snow",
-          "tempF": 32
+          "tempF": 34
         },
         {
           "name": "Tuesday Night",
-          "pop": 78,
-          "short": "Light Snow",
-          "tempF": 28
+          "pop": 71,
+          "short": "Light Snow Likely",
+          "tempF": 29
         },
         {
           "name": "Wednesday",
-          "pop": 35,
+          "pop": 25,
           "short": "Chance Light Snow",
-          "tempF": 32
+          "tempF": 35
         },
         {
           "name": "Wednesday Night",
-          "pop": 14,
+          "pop": 9,
           "short": "Mostly Cloudy",
-          "tempF": 24
+          "tempF": 25
         },
         {
           "name": "Thursday",
-          "pop": 22,
-          "short": "Partly Sunny then Slight Chance Light Snow",
-          "tempF": 32
+          "pop": 4,
+          "short": "Partly Sunny",
+          "tempF": 34
         },
         {
           "name": "Thursday Night",
-          "pop": 26,
-          "short": "Chance Light Snow",
-          "tempF": 25
+          "pop": 39,
+          "short": "Mostly Cloudy then Chance Light Snow",
+          "tempF": 27
+        },
+        {
+          "name": "Friday",
+          "pop": 69,
+          "short": "Light Snow Likely",
+          "tempF": 33
         }
       ]
     },
@@ -214,33 +214,21 @@
       "periods": [
         {
           "name": "Today",
-          "pop": 1,
-          "short": "Partly Sunny",
-          "tempF": 39
+          "pop": 100,
+          "short": "Light Rain then Slight Chance Snow Showers",
+          "tempF": 40
         },
         {
           "name": "Tonight",
-          "pop": 97,
-          "short": "Mostly Cloudy then Light Rain",
-          "tempF": 33
-        },
-        {
-          "name": "Monday",
-          "pop": 100,
-          "short": "Rain And Snow",
-          "tempF": 41
-        },
-        {
-          "name": "Monday Night",
-          "pop": 15,
-          "short": "Slight Chance Snow Showers then Mostly Cloudy",
-          "tempF": 20
+          "pop": 40,
+          "short": "Chance Snow Showers then Mostly Cloudy",
+          "tempF": 21
         },
         {
           "name": "Tuesday",
-          "pop": 6,
+          "pop": 5,
           "short": "Mostly Sunny",
-          "tempF": 24
+          "tempF": 25
         },
         {
           "name": "Tuesday Night",
@@ -252,25 +240,37 @@
           "name": "Wednesday",
           "pop": 0,
           "short": "Partly Sunny",
-          "tempF": 31
+          "tempF": 32
         },
         {
           "name": "Wednesday Night",
           "pop": 0,
           "short": "Mostly Cloudy",
-          "tempF": 25
+          "tempF": 26
         },
         {
           "name": "Thursday",
-          "pop": 17,
-          "short": "Partly Sunny then Slight Chance Light Rain",
-          "tempF": 39
+          "pop": 7,
+          "short": "Partly Sunny",
+          "tempF": 40
         },
         {
           "name": "Thursday Night",
-          "pop": 26,
-          "short": "Chance Light Rain then Slight Chance Light Snow",
-          "tempF": 31
+          "pop": 32,
+          "short": "Chance Light Rain",
+          "tempF": 30
+        },
+        {
+          "name": "Friday",
+          "pop": 11,
+          "short": "Partly Sunny",
+          "tempF": 34
+        },
+        {
+          "name": "Friday Night",
+          "pop": 78,
+          "short": "Rain And Snow",
+          "tempF": 29
         }
       ]
     }
