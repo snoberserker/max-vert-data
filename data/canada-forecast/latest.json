@@ -1,21 +1,21 @@
 {
-  "collectedAt": "2026-11-30T12:35:05Z",
+  "collectedAt": "2026-11-30T18:33:18Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Banff",
-      "issuedAt": "2026-11-30T11:00:00Z",
+      "issuedAt": "2026-11-30T17:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Periods of snow",
-          "detail": "Periods of snow. Local amount 2 cm. Wind up to 15 km/h. Temperature steady near minus 4. Wind chill near minus 9.",
-          "temperature": -4,
+          "detail": "Periods of snow. Local amount 2 cm. Wind up to 15 km/h. High minus 3. Wind chill near minus 8.",
+          "temperature": -3,
           "unit": "C",
           "precipitation": null,
-          "wind": "10 km/h SW"
+          "wind": "10 km/h NE"
         },
         {
           "name": "Tonight",
@@ -143,13 +143,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kelowna",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Periods of rain mixed with snow",
-          "detail": "Periods of rain mixed with light snow ending this morning then cloudy. Rain beginning this afternoon. Snow level rising to 1300 metres this afternoon. High plus 5.",
+          "summary": "Periods of rain",
+          "detail": "Cloudy. Periods of rain beginning this afternoon. Snow level 1300 metres. High plus 5.",
           "temperature": 5,
           "unit": "C",
           "precipitation": null,
@@ -281,13 +281,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Sparwood",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Snow",
-          "detail": "Snow. Amount 2 to 4 cm. High zero.",
+          "summary": "Light wet snow",
+          "detail": "Light wet snow. High zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -297,7 +297,7 @@
           "name": "Tonight",
           "daytime": false,
           "summary": "Snow",
-          "detail": "Snow. Amount 2 cm except 5 cm near Fernie. Temperature steady near zero.",
+          "detail": "Snow or wet snow. Amount 2 to 4 cm. Temperature steady near zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -418,14 +418,14 @@
     "lake-louise": {
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
-      "sourceLocation": "Yoho (National Park)",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "sourceLocation": "Kootenay (National Park)",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Periods of snow",
-          "detail": "Cloudy. Periods of snow beginning this morning. Local amount 2 cm. Wind west 20 km/h. High minus 3. Wind chill minus 15 this morning and minus 9 this afternoon.",
+          "detail": "Periods of snow. Local amount 2 cm. Wind west 20 km/h. High minus 3. Wind chill near minus 13.",
           "temperature": -3,
           "unit": "C",
           "precipitation": null,
@@ -557,13 +557,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Jasper",
-      "issuedAt": "2026-11-30T11:00:00Z",
+      "issuedAt": "2026-11-30T17:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Periods of snow",
-          "detail": "Periods of snow. Local amount 2 to 4 cm. Wind becoming northeast 20 km/h this morning. Temperature steady near minus 2. Wind chill near minus 9.",
+          "detail": "Periods of snow. Local amount 2 to 4 cm. Wind up to 15 km/h. Temperature steady near minus 2. Wind chill near minus 8.",
           "temperature": -2,
           "unit": "C",
           "precipitation": null,
@@ -695,17 +695,17 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Montmagny",
-      "issuedAt": "2026-11-30T10:00:00Z",
+      "issuedAt": "2026-11-30T16:30:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Rain",
-          "detail": "Rain. Amount 10 to 15 mm. Wind becoming southeast 20 km/h gusting to 40 early this morning then becoming west 20 gusting to 40 this afternoon. High 6.",
+          "detail": "Rain. Amount 10 to 15 mm. Wind southeast 20 km/h gusting to 40 becoming light this afternoon. Wind becoming west 20 gusting to 40 late this afternoon. High 6.",
           "temperature": 6,
           "unit": "C",
           "precipitation": null,
-          "wind": "15 km/h SE"
+          "wind": "20 km/h SE"
         },
         {
           "name": "Tonight",
@@ -833,13 +833,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Revelstoke",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Flurries or rain showers",
-          "detail": "Flurries and rain showers changing to periods of rain near noon. Snow level rising to 1000 metres near noon. Local snowfall amount 2 cm. High plus 3.",
+          "summary": "Periods of rain or snow",
+          "detail": "Flurries and rain showers changing to periods of rain near noon. Snow level rising to 1000 metres near noon. High plus 3.",
           "temperature": 3,
           "unit": "C",
           "precipitation": null,
@@ -971,14 +971,14 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kamloops",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Periods of light snow or rain",
-          "detail": "Periods of light snow ending this morning then cloudy with 40 percent chance of rain showers late this morning and early this afternoon. Periods of rain beginning this afternoon. Snow level rising to 1000 metres this afternoon. Wind becoming east 20 km/h early this afternoon. High 6.",
-          "temperature": 6,
+          "summary": "Chance of showers",
+          "detail": "Cloudy. 40 percent chance of showers early this afternoon. Periods of rain beginning this afternoon. Snow level 700 metres rising to 1000 metres this afternoon. Wind becoming east 20 km/h early this afternoon. High plus 5.",
+          "temperature": 5,
           "unit": "C",
           "precipitation": null,
           "wind": "15 km/h E"
@@ -1007,8 +1007,8 @@
           "name": "Tuesday night",
           "daytime": false,
           "summary": "Chance of showers",
-          "detail": "Cloudy with 30 percent chance of showers. Low plus 1.",
-          "temperature": 1,
+          "detail": "Cloudy with 30 percent chance of showers. Low zero.",
+          "temperature": 0,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -1109,13 +1109,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Whistler",
-      "issuedAt": "2026-11-30T12:00:00Z",
+      "issuedAt": "2026-11-30T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Rain",
-          "detail": "Periods of rain mixed with light wet snow ending this morning then cloudy and 30 percent chance of rain showers later this morning. Rain beginning near noon. High plus 4.",
+          "detail": "Cloudy. 30 percent chance of showers early this afternoon. Rain beginning this afternoon. High plus 4.",
           "temperature": 4,
           "unit": "C",
           "precipitation": null,
