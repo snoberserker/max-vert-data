@@ -2,15 +2,43 @@
  "corridor": "i70",
  "label": "I-70 Denver \u2192 Grand Junction (Summit County ski corridor)",
  "source": "CDOT api-511x-co.carsprogram.org (no auth)",
- "collectedAt": "2026-12-02T11:31:30.887408+00:00",
- "activeEvents": 21,
+ "collectedAt": "2026-12-02T14:18:58.911271+00:00",
+ "activeEvents": 26,
  "events": [
+  {
+   "id": "CDOT-36715028721WB",
+   "type": "roadReports",
+   "headline": "I-70 westbound: Right lane closed, due to road maintenance operations, slower speeds advised.",
+   "description": "<div data-test-desc-type='roadReports'><p> Between Exit 105: New Castle and Exit 97: Silt (near New Castle) from Mile Point 105 to Mile Point 103. The right lane is closed due to road maintenance operations. Slower speeds are advised. </p> <p><i>Comment:</i> Right lane closure for bridge joint repair. Speed reduced to 55 MPH. </p> </div>",
+   "icon": "tg_lane_closure"
+  },
+  {
+   "id": "CDOT-36714062924WB",
+   "type": "roadReports",
+   "headline": "I-70 westbound: Exit ramp partially closed, due to a crash.",
+   "description": "<div data-test-desc-type='roadReports'><p> At Exit ramp to Peoria Street. Exit ramp partially closed due to a crash. </p> </div>",
+   "icon": "tg_lane_closure"
+  },
   {
    "id": "CDOT-20653903231BOTH",
    "type": "roadReports",
    "headline": "CO 82 in both directions: Seasonal closure.",
    "description": "<div data-test-desc-type='roadReports'><p> Between Tagert Lake Road (4 miles east of the Aspen area) and Carlton Tunnel Road (12 miles west of the Twin Lakes area) from Mile Point 47 to Mile Point 68. Seasonal closure. Until May 24, 2027 at about 12:00AM MST. <p>Full schedule below:<br/> <strong>&nbsp;&nbsp;&nbsp;&nbsp;&bull; November 20, 8:48AM - May 24, 2027, 12:00AM <br/></strong> </p> </p> </div>",
    "icon": "tg_closure"
+  },
+  {
+   "id": "CDOT-36714395964NB",
+   "type": "roadReports",
+   "headline": "I-225 northbound: Lane(s) reopened to traffic.",
+   "description": "<div data-test-desc-type='roadReports'><p> Between US 40; Colfax Avenue and I-70 (Aurora) at Mile Point 10.4. Lane(s) have reopened to traffic. </p> </div>",
+   "icon": "tg_info"
+  },
+  {
+   "id": "CDOT-36715061923WB",
+   "type": "roadClosures",
+   "headline": "CO 52 westbound: Road closed, due to road construction.",
+   "description": "<div data-test-desc-type='roadWork'><p> Between US 85 and County Road 23 (Fort Lupton) from Mile Point 19.9 to Mile Point 19.7. Road closed due to road construction. <span style='font-weight:bold;'> Starting December 10, 2026 at 7:00AM MST until December 10, 2026 at about 4:30PM MST.</span> </p> <p><i>Comment:</i> Westbound CO 52 closed west of US 85 </p> </div>",
+   "icon": "icon-scheduled-event-10-fill-solid"
   },
   {
    "id": "CDOT-36703058079WB",
@@ -23,7 +51,7 @@
    "id": "COSEG-522808",
    "type": "roadClosures",
    "headline": "Gunnison County Road 12: Seasonal Closure.",
-   "description": "<div data-test-desc-type='roadReports'><p> Between CO 133 and the end of Gunnison County Road 12 from Mile Point 0.3 to Mile Point 31. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Chance of Light Snow Showers. Chance of Light Rain Showers. Wind gusts of up to 22 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='roadReports'><p> Between CO 133 and the end of Gunnison County Road 12 from Mile Point 0.3 to Mile Point 31. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 21 mph are expected. </p> </div>",
    "icon": "tg_closure"
   },
   {
@@ -37,7 +65,7 @@
    "id": "COSEG-522846",
    "type": "roadClosures",
    "headline": "CO 5/Mount Blue Sky Road: Seasonal Closure.",
-   "description": "<div data-test-desc-type='roadReports'><p> Between CO 103 and Mount Blue Sky from Mile Point 0 to Mile Point 14.9. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Partly cloudy. Wind gusts of up to 32 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='roadReports'><p> Between CO 103 and Mount Blue Sky from Mile Point 0 to Mile Point 14.9. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Slight chance of Light Snow Showers. Wind gusts of up to 28 mph are expected. </p> </div>",
    "icon": "tg_closure"
   },
   {
@@ -58,15 +86,15 @@
    "id": "COSEG-522849",
    "type": "roadClosures",
    "headline": "CR 381: Seasonal Closure.",
-   "description": "<div data-test-desc-type='roadReports'><p> Between the start of CR 381 and CR 62 (1 to 11 miles north of the Georgetown area) from Mile Point 12.5 to Mile Point 1.9. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Partly cloudy. Wind gusts of up to 30 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='roadReports'><p> Between the start of CR 381 and CR 62 (1 to 11 miles north of the Georgetown area) from Mile Point 12.5 to Mile Point 1.9. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Slight chance of Light Snow Showers. Wind gusts of up to 22 mph are expected. </p> </div>",
    "icon": "tg_closure"
   },
   {
    "id": "CDOT-36703057365WB",
    "type": "roadClosures",
    "headline": "CO 52 westbound: Road closed, due to road construction.",
-   "description": "<div data-test-desc-type='roadWork'><p> Between US 85 and County Road 23 (Fort Lupton) from Mile Point 19.9 to Mile Point 19.7. Road closed due to road construction. <span style='font-weight:bold;'> Starting today at 7:00AM MST until today at about 4:30PM MST.</span> </p> <p><i>Comment:</i> Westbound CO 52 closed west of US 85 off ramp </p> </div>",
-   "icon": "icon-scheduled-event-2-fill-solid"
+   "description": "<div data-test-desc-type='roadReports'><p> Between US 85 and County Road 23 (Fort Lupton) from Mile Point 19.9 to Mile Point 19.7. Road closed expect delays due to road construction. Until today at about 4:30PM MST. <p>Full schedule below:<br/> <strong>&nbsp;&nbsp;&nbsp;&nbsp;&bull; December 2, 7:00AM - December 2, 4:30PM <br/></strong> </p> </p> <p><i>Comment:</i> Westbound CO 52 closed west of US 85 off ramp </p> </div>",
+   "icon": "tg_closure"
   },
   {
    "id": "CDOT-36703056615WB",
@@ -100,7 +128,7 @@
    "id": "COSEG-589046",
    "type": "roadClosures",
    "headline": "CO 82: Seasonal Closure.",
-   "description": "<div data-test-desc-type='roadReports'><p> Between Benedict Drive (Aspen) and Carlton Tunnel Road (13 miles west of the Twin Lakes area) from Mile Point 41.9 to Mile Point 67.4. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Chance of Light Snow Showers. Wind gusts of up to 25 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='roadReports'><p> Between Benedict Drive (Aspen) and Carlton Tunnel Road (13 miles west of the Twin Lakes area) from Mile Point 41.9 to Mile Point 67.4. Seasonal Closure. </p> <p data-test-desc-ndfd><i>Forecast Weather (next 6 hours):</i> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 21 mph are expected. </p> </div>",
    "icon": "tg_closure"
   },
   {
@@ -111,45 +139,52 @@
    "icon": "icon-scheduled-event-7-fill-solid"
   },
   {
+   "id": "COSEG-590635",
+   "type": "winterDriving",
+   "headline": "US 50: Snow, Wet.",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Grand Junction-Delta'><p> Between I-70 Business; Ute Avenue (Grand Junction) and 1250 Road (Delta) from Mile Point 31.8 to Mile Point 66.6. <span data-test-desc-phrase='50-7'> Snow</span>. <span data-test-desc-phrase='50-9'> Wet</span>. </p> <p data-test-desc-ndfd> Chance of Light Rain Showers. Wind gusts of up to 24 mph are expected. </p> </div>",
+   "icon": "driving_snow"
+  },
+  {
    "id": "COSEG-522808",
    "type": "winterDriving",
    "headline": "Gunnison County Road 12: Seasonal Closure.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Kebler Pass'><p> Between CO 133 and the end of Gunnison County Road 12 from Mile Point 0.3 to Mile Point 31. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Chance of Light Rain Showers. Wind gusts of up to 22 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Kebler Pass'><p> Between CO 133 and the end of Gunnison County Road 12 from Mile Point 0.3 to Mile Point 31. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 21 mph are expected. </p> </div>",
    "icon": "driving_snow"
   },
   {
    "id": "COSEG-522846",
    "type": "winterDriving",
    "headline": "CO 5/Mount Blue Sky Road: Seasonal Closure.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Mt. Evans'><p> Between CO 103 and Mount Blue Sky from Mile Point 0 to Mile Point 14.9. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Partly cloudy. Wind gusts of up to 32 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Mt. Evans'><p> Between CO 103 and Mount Blue Sky from Mile Point 0 to Mile Point 14.9. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Slight chance of Light Snow Showers. Wind gusts of up to 28 mph are expected. </p> </div>",
    "icon": "driving_snow"
   },
   {
    "id": "COSEG-522849",
    "type": "winterDriving",
    "headline": "CR 381: Seasonal Closure.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Guanella Pass'><p> Between the start of CR 381 and CR 62 (1 to 11 miles north of the Georgetown area) from Mile Point 12.5 to Mile Point 1.9. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Partly cloudy. Wind gusts of up to 30 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Guanella Pass'><p> Between the start of CR 381 and CR 62 (1 to 11 miles north of the Georgetown area) from Mile Point 12.5 to Mile Point 1.9. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Slight chance of Light Snow Showers. Wind gusts of up to 22 mph are expected. </p> </div>",
    "icon": "driving_snow"
   },
   {
    "id": "COSEG-522943",
    "type": "winterDriving",
    "headline": "CO 91: Wet in areas, Dry.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Fremont Pass'><p> Between US 24 (Leadville North) and I-70 (near Copper Mountain) from Mile Point 0 to Mile Point 22.6. <span data-test-desc-phrase='50-10'> Wet in areas</span>. <span data-test-desc-phrase='50-17'> Dry</span>. </p> <p data-test-desc-ndfd> Slight chance of Light Snow Showers. Wind gusts of up to 19 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Fremont Pass'><p> Between US 24 (Leadville North) and I-70 (near Copper Mountain) from Mile Point 0 to Mile Point 22.6. <span data-test-desc-phrase='50-10'> Wet in areas</span>. <span data-test-desc-phrase='50-17'> Dry</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 17 mph are expected. </p> </div>",
    "icon": "driving_wet"
   },
   {
    "id": "COSEG-522937",
    "type": "winterDriving",
    "headline": "CO 65: Icy and snow packed spots.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Grand Mesa'><p> Between CO 92 (near Orchard City) and CO 330 (39 miles north of the Cedaredge area) from Mile Point 0 to Mile Point 51.2. <span data-test-desc-phrase='50-18'> Icy and snow packed spots</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 25 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Grand Mesa'><p> Between CO 92 (near Orchard City) and CO 330 (39 miles north of the Cedaredge area) from Mile Point 0 to Mile Point 51.2. <span data-test-desc-phrase='50-18'> Icy and snow packed spots</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 21 mph are expected. </p> </div>",
    "icon": "driving_icy"
   },
   {
    "id": "COSEG-589046",
    "type": "winterDriving",
    "headline": "CO 82: Seasonal Closure.",
-   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Independence Pass'><p> Between Benedict Drive (Aspen) and Carlton Tunnel Road (13 miles west of the Twin Lakes area) from Mile Point 41.9 to Mile Point 67.4. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Wind gusts of up to 25 mph are expected. </p> </div>",
+   "description": "<div data-test-desc-type='winterDriving' data-test-desc-segments='Independence Pass'><p> Between Benedict Drive (Aspen) and Carlton Tunnel Road (13 miles west of the Twin Lakes area) from Mile Point 41.9 to Mile Point 67.4. <span data-test-desc-phrase='50-48'> Seasonal Closure</span>. </p> <p data-test-desc-ndfd> Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 21 mph are expected. </p> </div>",
    "icon": "driving_snow"
   }
  ]

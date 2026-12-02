@@ -2,7 +2,7 @@
  "corridor": "i90",
  "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
  "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
- "collectedAt": "2026-12-02T11:31:31.428266+00:00",
+ "collectedAt": "2026-12-02T14:18:59.686826+00:00",
  "activeEvents": 9,
  "events": [
   {
@@ -15,19 +15,11 @@
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and dry. ",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1796170160630
-  },
-  {
-   "type": "alert",
    "headline": "I-90 FROM SR 904 TO US 195: The road is bare and dry.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1796189965550
+   "updated": 1796216629797
   },
   {
    "type": "alert",
@@ -35,7 +27,15 @@
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1796170182690
+   "updated": 1796219478870
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796218744167
   },
   {
    "type": "alert",
@@ -71,11 +71,11 @@
   },
   {
    "type": "alert",
-   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry.",
+   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and dry. ",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1796170192527
+   "updated": 1796215662503
   }
  ]
 }

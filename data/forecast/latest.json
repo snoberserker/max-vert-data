@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T11:30:52.582816+00:00",
+  "collectedAt": "2026-12-02T14:18:43.528993+00:00",
   "date": "2026-12-02",
   "points": [
     {
@@ -9,19 +9,13 @@
       "office": "HNX",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 48,
-          "short": "Chance Light Snow",
-          "tempF": 24
-        },
-        {
-          "name": "Wednesday",
+          "name": "Today",
           "pop": 7,
           "short": "Mostly Sunny",
           "tempF": 32
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "pop": 1,
           "short": "Partly Cloudy",
           "tempF": 22
@@ -67,6 +61,12 @@
           "pop": 4,
           "short": "Mostly Sunny",
           "tempF": 26
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 6,
+          "short": "Mostly Clear",
+          "tempF": 9
         }
       ]
     },
@@ -77,19 +77,13 @@
       "office": "BOU",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 8,
-          "short": "Mostly Cloudy",
-          "tempF": 21
-        },
-        {
-          "name": "Wednesday",
+          "name": "Today",
           "pop": 48,
           "short": "Partly Sunny then Chance Snow Showers",
           "tempF": 41
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "pop": 76,
           "short": "Snow Showers",
           "tempF": 19
@@ -135,6 +129,12 @@
           "pop": 46,
           "short": "Chance Snow Showers",
           "tempF": 27
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 12,
+          "short": "Partly Cloudy",
+          "tempF": 4
         }
       ]
     },
@@ -145,19 +145,13 @@
       "office": "SLC",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 18,
-          "short": "Slight Chance Light Snow",
-          "tempF": 30
-        },
-        {
-          "name": "Wednesday",
+          "name": "Today",
           "pop": 39,
           "short": "Chance Light Snow",
           "tempF": 35
         },
         {
-          "name": "Wednesday Night",
+          "name": "Tonight",
           "pop": 39,
           "short": "Chance Light Snow then Mostly Cloudy",
           "tempF": 28
@@ -203,6 +197,12 @@
           "pop": 12,
           "short": "Partly Sunny",
           "tempF": 24
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 5,
+          "short": "Partly Cloudy",
+          "tempF": 14
         }
       ]
     },
@@ -215,7 +215,7 @@
         {
           "name": "Today",
           "pop": 2,
-          "short": "Partly Sunny",
+          "short": "Mostly Sunny",
           "tempF": 31
         },
         {
