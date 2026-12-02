@@ -2,18 +2,9 @@
  "corridor": "seatosky",
  "label": "Vancouver \u2192 Whistler (Sea-to-Sky, Hwy 99)",
  "source": "DriveBC Open511 (api.open511.gov.bc.ca)",
- "collectedAt": "2026-12-01T14:18:11.145411+00:00",
- "activeEvents": 2,
+ "collectedAt": "2026-12-02T11:31:24.118090+00:00",
+ "activeEvents": 1,
  "events": [
-  {
-   "id": "drivebc.ca/RIDE-108705",
-   "type": "CONSTRUCTION",
-   "severity": "MINOR",
-   "headline": "CONSTRUCTION",
-   "description": "Road maintenance at Highway 99, In West Vancouver and Larsen Creek Pullout. Starting 7:30 AM PCT on Tuesday December 1, 2026 until 5:30 PM PCT on Tuesday December 1, 2026. Right lane closed. Watch for traffic control. Last update: November 30th, 2026 at 11:45am PCT.",
-   "updated": "2026-11-30T11:45:42-07:00",
-   "status": "ACTIVE"
-  },
   {
    "id": "drivebc.ca/RIDE-103722",
    "type": "CONSTRUCTION",
