@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T00:59:47Z",
+  "collectedAt": "2026-12-02T06:49:37Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
@@ -517,13 +517,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Jasper",
-      "issuedAt": "2026-12-01T22:00:00Z",
+      "issuedAt": "2026-12-02T05:06:00Z",
       "periods": [
         {
           "name": "Tonight",
           "daytime": false,
           "summary": "Chance of flurries",
-          "detail": "Partly cloudy with 30 percent chance of flurries this evening then clear. Wind up to 15 km/h. Low minus 3. Wind chill minus 7 overnight.",
+          "detail": "Cloudy with 30 percent chance of flurries near midnight then partly cloudy. Wind up to 15 km/h. Low minus 3. Wind chill near minus 7.",
           "temperature": -3,
           "unit": "C",
           "precipitation": null,
