@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T01:02:40Z",
+  "collectedAt": "2026-12-03T06:51:31Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
@@ -388,7 +388,7 @@
     "lake-louise": {
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
-      "sourceLocation": "Yoho (National Park)",
+      "sourceLocation": "Kootenay (National Park)",
       "issuedAt": "2026-12-03T00:30:00Z",
       "periods": [
         {
