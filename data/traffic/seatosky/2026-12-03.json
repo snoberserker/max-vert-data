@@ -1,0 +1,18 @@
+{
+ "corridor": "seatosky",
+ "label": "Vancouver \u2192 Whistler (Sea-to-Sky, Hwy 99)",
+ "source": "DriveBC Open511 (api.open511.gov.bc.ca)",
+ "collectedAt": "2026-12-03T11:31:46.879789+00:00",
+ "activeEvents": 1,
+ "events": [
+  {
+   "id": "drivebc.ca/RIDE-103722",
+   "type": "CONSTRUCTION",
+   "severity": "MINOR",
+   "headline": "CONSTRUCTION",
+   "description": "Road maintenance from Highway 99, At Nordic Drive and 500m West of Nordic Drive to In Whistler. Starting Tue Oct 13 until Thu Dec 31. From 6:00 AM to 7:00 PM PDT, every day. Single lane alternating traffic. Last update: October 15th, 2026 at 12:56pm PDT. Fuel management and reduction for community wildfire risk reduction.",
+   "updated": "2026-10-15T12:56:55-07:00",
+   "status": "ACTIVE"
+  }
+ ]
+}

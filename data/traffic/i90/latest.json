@@ -2,7 +2,7 @@
  "corridor": "i90",
  "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
  "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
- "collectedAt": "2026-12-02T14:18:59.686826+00:00",
+ "collectedAt": "2026-12-03T11:31:58.532428+00:00",
  "activeEvents": 9,
  "events": [
   {
@@ -15,11 +15,27 @@
   },
   {
    "type": "alert",
+   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796291844660
+  },
+  {
+   "type": "alert",
    "headline": "I-90 FROM SR 904 TO US 195: The road is bare and dry.",
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1796216629797
+   "updated": 1796290492657
+  },
+  {
+   "type": "alert",
+   "headline": "The westbound Winchester rest area on I90 at milepost 161.83 will be closed for maintenance until further notice.",
+   "road": "I-90",
+   "direction": "Westbound",
+   "closed": 0,
+   "updated": 1792466870430
   },
   {
    "type": "alert",
@@ -27,15 +43,7 @@
    "road": "I-90",
    "direction": "Both Directions",
    "closed": 0,
-   "updated": 1796219478870
-  },
-  {
-   "type": "alert",
-   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry.",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1796218744167
+   "updated": 1796291764760
   },
   {
    "type": "alert",
@@ -47,11 +55,11 @@
   },
   {
    "type": "alert",
-   "headline": "The westbound Winchester rest area on I90 at milepost 161.83 will be closed for maintenance until further notice.",
+   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and dry. ",
    "road": "I-90",
-   "direction": "Westbound",
+   "direction": "Both Directions",
    "closed": 0,
-   "updated": 1792466870430
+   "updated": 1796273079730
   },
   {
    "type": "alert",
@@ -68,14 +76,6 @@
    "direction": "Westbound",
    "closed": 0,
    "updated": 1796079636170
-  },
-  {
-   "type": "alert",
-   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and dry. ",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1796215662503
   }
  ]
 }
