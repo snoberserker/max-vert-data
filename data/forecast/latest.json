@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T11:31:24.766868+00:00",
+  "collectedAt": "2026-12-03T14:18:30.680810+00:00",
   "date": "2026-12-03",
   "points": [
     {
@@ -9,19 +9,13 @@
       "office": "HNX",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 3,
-          "short": "Mostly Cloudy",
-          "tempF": 22
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "pop": 98,
           "short": "Light Snow",
           "tempF": 29
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "pop": 98,
           "short": "Snow",
           "tempF": 11
@@ -67,6 +61,12 @@
           "pop": 7,
           "short": "Sunny",
           "tempF": 24
+        },
+        {
+          "name": "Monday Night",
+          "pop": 7,
+          "short": "Mostly Clear",
+          "tempF": 9
         }
       ]
     },
@@ -77,19 +77,13 @@
       "office": "BOU",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 91,
-          "short": "Snow",
-          "tempF": 23
-        },
-        {
-          "name": "Thursday",
-          "pop": 65,
-          "short": "Light Snow Likely then Mostly Cloudy",
+          "name": "Today",
+          "pop": 76,
+          "short": "Light Snow",
           "tempF": 33
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "pop": 1,
           "short": "Mostly Cloudy",
           "tempF": 17
@@ -135,6 +129,12 @@
           "pop": 10,
           "short": "Mostly Sunny",
           "tempF": 31
+        },
+        {
+          "name": "Monday Night",
+          "pop": 9,
+          "short": "Partly Cloudy",
+          "tempF": 2
         }
       ]
     },
@@ -145,19 +145,13 @@
       "office": "SLC",
       "periods": [
         {
-          "name": "Overnight",
-          "pop": 13,
-          "short": "Partly Cloudy",
-          "tempF": 27
-        },
-        {
-          "name": "Thursday",
+          "name": "Today",
           "pop": 13,
           "short": "Partly Sunny",
           "tempF": 33
         },
         {
-          "name": "Thursday Night",
+          "name": "Tonight",
           "pop": 95,
           "short": "Snow",
           "tempF": 28
@@ -203,6 +197,12 @@
           "pop": 12,
           "short": "Mostly Sunny",
           "tempF": 22
+        },
+        {
+          "name": "Monday Night",
+          "pop": 12,
+          "short": "Mostly Cloudy",
+          "tempF": 9
         }
       ]
     },

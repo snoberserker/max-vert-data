@@ -2,17 +2,9 @@
  "corridor": "i90",
  "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
  "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
- "collectedAt": "2026-12-03T11:31:58.532428+00:00",
+ "collectedAt": "2026-12-03T14:18:47.418325+00:00",
  "activeEvents": 9,
  "events": [
-  {
-   "type": "alert",
-   "headline": "Travelers will experience single-lane closures 24/7 on I-90 at Hansen Rd. in Moses Lake (milepost 174) through February 2027. Eastbound travelers heading north or south of Hansen Road must use Exit 169 at Hiawatha Road. Westbound travelers heading north may use exit 174. Travelers heading south must use exit 169 and follow the South Frontage Road detour.",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1795188755163
-  },
   {
    "type": "alert",
    "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and dry.",
@@ -31,19 +23,19 @@
   },
   {
    "type": "alert",
+   "headline": "I-90 FROM RITZVILLE TO SR 904: The road is bare and dry.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796306954047
+  },
+  {
+   "type": "alert",
    "headline": "The westbound Winchester rest area on I90 at milepost 161.83 will be closed for maintenance until further notice.",
    "road": "I-90",
    "direction": "Westbound",
    "closed": 0,
    "updated": 1792466870430
-  },
-  {
-   "type": "alert",
-   "headline": "I-90 FROM RITZVILLE TO SR 904: The road is bare and dry.",
-   "road": "I-90",
-   "direction": "Both Directions",
-   "closed": 0,
-   "updated": 1796291764760
   },
   {
    "type": "alert",
@@ -76,6 +68,14 @@
    "direction": "Westbound",
    "closed": 0,
    "updated": 1796079636170
+  },
+  {
+   "type": "alert",
+   "headline": "Travelers will experience single-lane closures 24/7 on I-90 at Hansen Rd. in Moses Lake (milepost 174) through February 2027. Eastbound travelers heading north or south of Hansen Road must use Exit 169 at Hiawatha Road. Westbound travelers heading north may use exit 174. Travelers heading south must use exit 169 and follow the South Frontage Road detour.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1795188755163
   }
  ]
 }
