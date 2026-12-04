@@ -1,0 +1,97 @@
+{
+ "corridor": "i90",
+ "label": "Seattle \u2192 Snoqualmie Pass (I-90)",
+ "source": "WSDOT ArcGIS FeatureServers data.wsdot.wa.gov (no key)",
+ "collectedAt": "2026-12-04T11:31:24.689954+00:00",
+ "activeEvents": 11,
+ "events": [
+  {
+   "type": "alert",
+   "headline": "The RV dump station for east and westbound is now closed for the winter season until further notice.",
+   "road": "I-90",
+   "direction": "Westbound",
+   "closed": 0,
+   "updated": 1796326032760
+  },
+  {
+   "type": "alert",
+   "headline": "Travelers will experience single-lane closures 24/7 on I-90 at Hansen Rd. in Moses Lake (milepost 174) through February 2027. Eastbound travelers heading north or south of Hansen Road must use Exit 169 at Hiawatha Road. Westbound travelers heading north may use exit 174. Travelers heading south must use exit 169 and follow the South Frontage Road detour.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1795188755163
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM RITZVILLE TO SR 904: The road is bare and wet to bare and dry in areas.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796378710377
+  },
+  {
+   "type": "alert",
+   "headline": "The eastbound I-90 off-ramp to Factoria Boulevard will be closed overnight from 9 p.m. \u2013 7 a.m., <br/>starting the night of Friday, Dec. 4 to the morning of Saturday, Dec. 5. A signed detour will be in place.",
+   "road": "I-90",
+   "direction": "Eastbound",
+   "closed": 0,
+   "updated": 1796068651367
+  },
+  {
+   "type": "alert",
+   "headline": "The westbound Winchester rest area on I90 at milepost 161.83 will be closed for maintenance until further notice.",
+   "road": "I-90",
+   "direction": "Westbound",
+   "closed": 0,
+   "updated": 1792466870430
+  },
+  {
+   "type": "alert",
+   "headline": "From 10 p.m. to 5 a.m. nightly Tuesday, Dec. 1, through Friday morning, Dec. 4, the eastbound I-90 HOV off-ramp to 142nd Place Southeast will close for construction. Signed detours will be available.",
+   "road": "I-90",
+   "direction": "Eastbound",
+   "closed": 0,
+   "updated": 1796079545180
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM SR 904 TO US 195: The road is bare and wet to bare and dry in areas",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796378761390
+  },
+  {
+   "type": "alert",
+   "headline": "The eastbound I-90 off-ramp to Factoria Boulevard will be closed nightly from 9 p.m. \u2013 5 a.m., starting <br/>the night of Monday, Nov. 30 to the morning of Friday, Dec. 4. A signed detour will be in place.",
+   "road": "I-90",
+   "direction": "Eastbound",
+   "closed": 0,
+   "updated": 1796068609540
+  },
+  {
+   "type": "alert",
+   "headline": "From 9 p.m. to 5 a.m. nightly Wednesday and Thursday nights, Dec. 2-3, the westbound I-90 on-ramp from 148th Avenue Southeast will close for construction. Signed detours will be available.",
+   "road": "I-90",
+   "direction": "Westbound",
+   "closed": 0,
+   "updated": 1796079636170
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM US195 TO BROADWAY: The road is bare and wet to bare and dry in areas.",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796378827130
+  },
+  {
+   "type": "alert",
+   "headline": "I-90 FROM BROADWAY TO THE IDAHO STATE LINE: The road is bare and wet to bare and dry in areas",
+   "road": "I-90",
+   "direction": "Both Directions",
+   "closed": 0,
+   "updated": 1796378805047
+  }
+ ]
+}
