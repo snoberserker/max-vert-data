@@ -1,38 +1,28 @@
 {
-  "collectedAt": "2026-12-04T18:32:51Z",
+  "collectedAt": "2026-12-05T00:45:34Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Banff",
-      "issuedAt": "2026-12-04T17:00:00Z",
+      "issuedAt": "2026-12-04T22:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly sunny",
-          "detail": "Mainly sunny. High plus 2.",
-          "temperature": 2,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "10 km/h SW"
-        },
         {
           "name": "Tonight",
           "daytime": false,
-          "summary": "Chance of flurries",
-          "detail": "Partly cloudy. 30 percent chance of flurries late this evening and overnight. Wind up to 15 km/h. Low minus 8. Wind chill minus 6 this evening and minus 11 overnight.",
-          "temperature": -8,
+          "summary": "A few clouds",
+          "detail": "A few clouds. Wind southwest 20 km/h becoming light early this evening. Low minus 7. Wind chill minus 12 overnight.",
+          "temperature": -7,
           "unit": "C",
           "precipitation": null,
-          "wind": "15 km/h SW"
+          "wind": "20 km/h SW"
         },
         {
           "name": "Saturday",
           "daytime": true,
           "summary": "Sunny",
-          "detail": "Sunny. Wind up to 15 km/h. High minus 1. Wind chill minus 13 in the morning and minus 6 in the afternoon.",
-          "temperature": -1,
+          "detail": "Sunny. Wind up to 15 km/h. High zero. Wind chill minus 12 in the morning.",
+          "temperature": 0,
           "unit": "C",
           "precipitation": null,
           "wind": "10 km/h SW"
@@ -40,12 +30,12 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Clear",
-          "detail": "Clear. Low minus 9.",
+          "summary": "Increasing cloudiness",
+          "detail": "Increasing cloudiness early in the evening. Wind up to 15 km/h. Low minus 9. Wind chill near minus 13.",
           "temperature": -9,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "15 km/h SW"
         },
         {
           "name": "Sunday",
@@ -70,9 +60,9 @@
         {
           "name": "Monday",
           "daytime": true,
-          "summary": "Sunny",
-          "detail": "Sunny. High minus 1.",
-          "temperature": -1,
+          "summary": "Chance of flurries",
+          "detail": "A mix of sun and cloud with 30 percent chance of flurries. High minus 3.",
+          "temperature": -3,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -81,8 +71,8 @@
           "name": "Monday night",
           "daytime": false,
           "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 2.",
-          "temperature": -2,
+          "detail": "Cloudy periods. Low minus 4.",
+          "temperature": -4,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -91,8 +81,8 @@
           "name": "Tuesday",
           "daytime": true,
           "summary": "Chance of flurries",
-          "detail": "Cloudy with 70 percent chance of flurries. High plus 1.",
-          "temperature": 1,
+          "detail": "A mix of sun and cloud with 70 percent chance of flurries. High zero.",
+          "temperature": 0,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -110,8 +100,8 @@
         {
           "name": "Wednesday",
           "daytime": true,
-          "summary": "A mix of sun and cloud",
-          "detail": "A mix of sun and cloud. High zero.",
+          "summary": "Cloudy",
+          "detail": "Cloudy. High zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -120,9 +110,9 @@
         {
           "name": "Wednesday night",
           "daytime": false,
-          "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 7.",
-          "temperature": -7,
+          "summary": "Cloudy",
+          "detail": "Cloudy. Low minus 5.",
+          "temperature": -5,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -130,9 +120,9 @@
         {
           "name": "Thursday",
           "daytime": true,
-          "summary": "Cloudy",
-          "detail": "Cloudy. High minus 2.",
-          "temperature": -2,
+          "summary": "Chance of flurries",
+          "detail": "Cloudy with 30 percent chance of flurries. High minus 1.",
+          "temperature": -1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -143,18 +133,8 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kelowna",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "A mix of sun and cloud",
-          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. High plus 5.",
-          "temperature": 5,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "5 km/h VR"
-        },
         {
           "name": "Tonight",
           "daytime": false,
@@ -178,12 +158,12 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Cloudy",
-          "detail": "Cloudy. Low minus 2.",
+          "summary": "Mainly cloudy",
+          "detail": "Mainly cloudy. Wind up to 15 km/h. Low minus 2. Wind chill minus 5 overnight.",
           "temperature": -2,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "10 km/h VR"
         },
         {
           "name": "Sunday",
@@ -281,18 +261,8 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Sparwood",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly cloudy",
-          "detail": "Mainly cloudy. High plus 1.",
-          "temperature": 1,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "5 km/h VR"
-        },
         {
           "name": "Tonight",
           "daytime": false,
@@ -301,7 +271,7 @@
           "temperature": -5,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "5 km/h VR"
         },
         {
           "name": "Saturday",
@@ -316,8 +286,8 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 9.",
+          "summary": "Partly cloudy",
+          "detail": "A few clouds. Increasing cloudiness after midnight. Low minus 9.",
           "temperature": -9,
           "unit": "C",
           "precipitation": null,
@@ -419,27 +389,17 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kootenay (National Park)",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly cloudy",
-          "detail": "Mainly cloudy. Wind up to 15 km/h. High minus 2. Wind chill near minus 11.",
-          "temperature": -2,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "15 km/h W"
-        },
         {
           "name": "Tonight",
           "daytime": false,
           "summary": "Partly cloudy",
-          "detail": "Partly cloudy. Wind up to 15 km/h. Low minus 9. Wind chill minus 10 this evening.",
+          "detail": "Partly cloudy. Wind west 20 km/h becoming light late this evening. Low minus 9. Wind chill minus 11 this evening.",
           "temperature": -9,
           "unit": "C",
           "precipitation": null,
-          "wind": "15 km/h W"
+          "wind": "20 km/h W"
         },
         {
           "name": "Saturday",
@@ -454,8 +414,8 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 11.",
+          "summary": "Partly cloudy",
+          "detail": "Partly cloudy. Low minus 11.",
           "temperature": -11,
           "unit": "C",
           "precipitation": null,
@@ -557,24 +517,14 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Jasper",
-      "issuedAt": "2026-12-04T17:00:00Z",
+      "issuedAt": "2026-12-04T22:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly sunny",
-          "detail": "Mainly sunny. High plus 3.",
-          "temperature": 3,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "5 km/h VR"
-        },
         {
           "name": "Tonight",
           "daytime": false,
-          "summary": "Chance of flurries",
-          "detail": "Increasing cloudiness early this evening. 60 percent chance of flurries late this evening and overnight. Wind up to 15 km/h. Low minus 6. Wind chill near minus 7.",
-          "temperature": -6,
+          "summary": "A few clouds",
+          "detail": "A few clouds. Wind up to 15 km/h. Low minus 5. Wind chill minus 9 overnight.",
+          "temperature": -5,
           "unit": "C",
           "precipitation": null,
           "wind": "10 km/h SW"
@@ -582,9 +532,9 @@
         {
           "name": "Saturday",
           "daytime": true,
-          "summary": "Chance of flurries",
-          "detail": "Mainly cloudy with 60 percent chance of flurries early in the morning. Clearing in the morning. Wind up to 15 km/h. High zero. Wind chill minus 10 in the morning.",
-          "temperature": 0,
+          "summary": "Mainly sunny",
+          "detail": "Sunny. Becoming a mix of sun and cloud in the afternoon. Wind up to 15 km/h. High plus 1. Wind chill minus 9 in the morning.",
+          "temperature": 1,
           "unit": "C",
           "precipitation": null,
           "wind": "10 km/h S"
@@ -592,18 +542,18 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Clear",
-          "detail": "Clear. Low minus 7.",
+          "summary": "Mainly cloudy",
+          "detail": "Mainly cloudy. Wind up to 15 km/h. Low minus 7. Wind chill minus 6 in the evening and minus 12 overnight.",
           "temperature": -7,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "10 km/h S"
         },
         {
           "name": "Sunday",
           "daytime": true,
-          "summary": "Chance of flurries",
-          "detail": "A mix of sun and cloud with 30 percent chance of flurries. High plus 1.",
+          "summary": "Sunny",
+          "detail": "Sunny. High plus 1.",
           "temperature": 1,
           "unit": "C",
           "precipitation": null,
@@ -613,7 +563,7 @@
           "name": "Sunday night",
           "daytime": false,
           "summary": "Chance of flurries",
-          "detail": "Cloudy periods with 40 percent chance of flurries. Low minus 3.",
+          "detail": "Cloudy with 40 percent chance of flurries. Low minus 3.",
           "temperature": -3,
           "unit": "C",
           "precipitation": null,
@@ -622,8 +572,8 @@
         {
           "name": "Monday",
           "daytime": true,
-          "summary": "A mix of sun and cloud",
-          "detail": "A mix of sun and cloud. High plus 2.",
+          "summary": "Chance of flurries",
+          "detail": "Cloudy with 40 percent chance of flurries. High plus 2.",
           "temperature": 2,
           "unit": "C",
           "precipitation": null,
@@ -633,8 +583,8 @@
           "name": "Monday night",
           "daytime": false,
           "summary": "Periods of snow",
-          "detail": "Periods of snow. Low minus 1.",
-          "temperature": -1,
+          "detail": "Periods of snow. Low plus 1.",
+          "temperature": 1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -652,8 +602,8 @@
         {
           "name": "Tuesday night",
           "daytime": false,
-          "summary": "Chance of flurries",
-          "detail": "Cloudy with 30 percent chance of flurries. Low minus 5.",
+          "summary": "Cloudy periods",
+          "detail": "Cloudy periods. Low minus 5.",
           "temperature": -5,
           "unit": "C",
           "precipitation": null,
@@ -662,8 +612,8 @@
         {
           "name": "Wednesday",
           "daytime": true,
-          "summary": "Cloudy",
-          "detail": "Cloudy. High zero.",
+          "summary": "Chance of flurries",
+          "detail": "Cloudy with 60 percent chance of flurries. High zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -672,8 +622,8 @@
         {
           "name": "Wednesday night",
           "daytime": false,
-          "summary": "Cloudy",
-          "detail": "Cloudy. Low minus 7.",
+          "summary": "Chance of flurries",
+          "detail": "Cloudy with 60 percent chance of flurries. Low minus 7.",
           "temperature": -7,
           "unit": "C",
           "precipitation": null,
@@ -682,9 +632,9 @@
         {
           "name": "Thursday",
           "daytime": true,
-          "summary": "Chance of flurries",
-          "detail": "Cloudy with 30 percent chance of flurries. High minus 3.",
-          "temperature": -3,
+          "summary": "Cloudy",
+          "detail": "Cloudy. High minus 1.",
+          "temperature": -1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -695,33 +645,23 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Montmagny",
-      "issuedAt": "2026-12-04T16:30:00Z",
+      "issuedAt": "2026-12-04T20:45:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Sunny",
-          "detail": "Sunny. High plus 3. UV index 1 or low.",
-          "temperature": 3,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "15 km/h N"
-        },
         {
           "name": "Tonight",
           "daytime": false,
           "summary": "Snow",
-          "detail": "Increasing cloudiness. Snow beginning overnight. Local amount 2 cm. Wind up to 15 km/h. Low minus 1. Wind chill minus 5 this evening.",
+          "detail": "Clear. Increasing cloudiness late this evening then snow beginning overnight. Wind up to 15 km/h. Low minus 1. Wind chill minus 5 this evening.",
           "temperature": -1,
           "unit": "C",
           "precipitation": null,
-          "wind": "10 km/h SE"
+          "wind": "5 km/h VR"
         },
         {
           "name": "Saturday",
           "daytime": true,
           "summary": "Snow",
-          "detail": "Snow ending in the afternoon then clearing. Local amount 2 cm. Wind becoming north 20 km/h in the afternoon. High plus 2.",
+          "detail": "Snow ending in the afternoon then clearing. Amount 2 to 4 cm. Wind becoming north 20 km/h in the afternoon. High plus 2.",
           "temperature": 2,
           "unit": "C",
           "precipitation": null,
@@ -731,17 +671,17 @@
           "name": "Saturday night",
           "daytime": false,
           "summary": "Clear",
-          "detail": "Clear. Low minus 5.",
+          "detail": "Clear. Wind north 20 km/h becoming light late in the evening. Low minus 5. Wind chill minus 8 overnight.",
           "temperature": -5,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "20 km/h N"
         },
         {
           "name": "Sunday",
           "daytime": true,
-          "summary": "Sunny",
-          "detail": "Sunny. High minus 1.",
+          "summary": "A mix of sun and cloud",
+          "detail": "A mix of sun and cloud. High minus 1.",
           "temperature": -1,
           "unit": "C",
           "precipitation": null,
@@ -751,8 +691,8 @@
           "name": "Sunday night",
           "daytime": false,
           "summary": "Periods of snow or rain",
-          "detail": "Periods of snow or rain. Low minus 2.",
-          "temperature": -2,
+          "detail": "Periods of snow or rain. Low minus 1.",
+          "temperature": -1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -761,8 +701,8 @@
           "name": "Monday",
           "daytime": true,
           "summary": "Rain",
-          "detail": "Rain. High 9.",
-          "temperature": 9,
+          "detail": "Rain. High 10.",
+          "temperature": 10,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -770,8 +710,8 @@
         {
           "name": "Monday night",
           "daytime": false,
-          "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 2.",
+          "summary": "Cloudy",
+          "detail": "Cloudy. Low minus 2.",
           "temperature": -2,
           "unit": "C",
           "precipitation": null,
@@ -791,8 +731,8 @@
           "name": "Tuesday night",
           "daytime": false,
           "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 5.",
-          "temperature": -5,
+          "detail": "Cloudy periods. Low minus 6.",
+          "temperature": -6,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -820,9 +760,9 @@
         {
           "name": "Thursday",
           "daytime": true,
-          "summary": "A mix of sun and cloud",
-          "detail": "A mix of sun and cloud. High zero.",
-          "temperature": 0,
+          "summary": "Chance of flurries",
+          "detail": "Cloudy with 60 percent chance of flurries. High plus 1.",
+          "temperature": 1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -833,27 +773,17 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Revelstoke",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "A mix of sun and cloud",
-          "detail": "Mainly cloudy. Clearing late this afternoon. High plus 4.",
-          "temperature": 4,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "10 km/h N"
-        },
         {
           "name": "Tonight",
           "daytime": false,
           "summary": "Mainly cloudy",
-          "detail": "Increasing cloudiness early this evening. Low zero.",
+          "detail": "Mainly cloudy. Snow level near valley bottom. Low zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "10 km/h N"
         },
         {
           "name": "Saturday",
@@ -868,8 +798,8 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Cloudy",
-          "detail": "Cloudy. Low minus 1.",
+          "summary": "Mainly cloudy",
+          "detail": "Mainly cloudy. Low minus 1.",
           "temperature": -1,
           "unit": "C",
           "precipitation": null,
@@ -971,23 +901,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kamloops",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly cloudy",
-          "detail": "Cloudy. Clearing late this afternoon. High 6.",
-          "temperature": 6,
-          "unit": "C",
-          "precipitation": null,
-          "wind": "5 km/h VR"
-        },
         {
           "name": "Tonight",
           "daytime": false,
           "summary": "Mainly cloudy",
-          "detail": "Increasing cloudiness early this evening. Low zero.",
+          "detail": "Mainly cloudy. Low zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
@@ -1006,12 +926,12 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Clear",
-          "detail": "Clear. Low zero.",
+          "summary": "A few clouds",
+          "detail": "A few clouds. Wind becoming east 30 km/h after midnight. Low zero.",
           "temperature": 0,
           "unit": "C",
           "precipitation": null,
-          "wind": ""
+          "wind": "15 km/h SE"
         },
         {
           "name": "Sunday",
@@ -1109,18 +1029,8 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Whistler",
-      "issuedAt": "2026-12-04T18:00:00Z",
+      "issuedAt": "2026-12-04T23:00:00Z",
       "periods": [
-        {
-          "name": "Today",
-          "daytime": true,
-          "summary": "Mainly cloudy",
-          "detail": "Mainly cloudy. Fog patches. High plus 3.",
-          "temperature": 3,
-          "unit": "C",
-          "precipitation": null,
-          "wind": ""
-        },
         {
           "name": "Tonight",
           "daytime": false,
@@ -1144,8 +1054,8 @@
         {
           "name": "Saturday night",
           "daytime": false,
-          "summary": "Cloudy periods",
-          "detail": "Cloudy periods. Low minus 2.",
+          "summary": "Partly cloudy",
+          "detail": "Partly cloudy. Temperature steady near minus 2.",
           "temperature": -2,
           "unit": "C",
           "precipitation": null,
