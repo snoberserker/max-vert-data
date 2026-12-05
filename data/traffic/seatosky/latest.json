@@ -2,8 +2,8 @@
  "corridor": "seatosky",
  "label": "Vancouver \u2192 Whistler (Sea-to-Sky, Hwy 99)",
  "source": "DriveBC Open511 (api.open511.gov.bc.ca)",
- "collectedAt": "2026-12-04T14:18:56.944120+00:00",
- "activeEvents": 3,
+ "collectedAt": "2026-12-05T11:31:02.873716+00:00",
+ "activeEvents": 2,
  "events": [
   {
    "id": "drivebc.ca/RIDE-109262",
@@ -12,15 +12,6 @@
    "headline": "CONSTRUCTION",
    "description": "Utility work from Highway 99, In Whistler and At Crazy Canuck Drive to In Whistler and At Autumn Drive. Starting 8:00 AM PCT on Monday December 7, 2026 until 4:00 PM PCT on Thursday December 10, 2026. From 8:00 AM to 4:00 PM PCT, Monday to Thursday. Single lane alternating traffic. Watch for traffic control. Last update: December 3rd, 2026 at 3:09pm PCT.",
    "updated": "2026-12-03T15:09:02-07:00",
-   "status": "ACTIVE"
-  },
-  {
-   "id": "drivebc.ca/RIDE-109281",
-   "type": "CONSTRUCTION",
-   "severity": "MINOR",
-   "headline": "CONSTRUCTION",
-   "description": "Ditch maintenance from Highway 99, In Whistler and At Alpha Lake Road to In Whistler and 14m West of Alta Lake Road. Starting 7:30 AM PCT on Friday December 4, 2026 until 5:30 PM PCT on Friday December 4, 2026. Lane closures in both directions. Watch for traffic control. Last update: December 3rd, 2026 at 4:25pm PCT.",
-   "updated": "2026-12-03T16:25:36-07:00",
    "status": "ACTIVE"
   },
   {

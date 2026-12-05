@@ -1,0 +1,278 @@
+{
+  "collectedAt": "2026-12-05T11:30:50.746919+00:00",
+  "date": "2026-12-05",
+  "points": [
+    {
+      "label": "Mammoth Mountain, CA",
+      "lat": 37.631,
+      "lon": -119.045,
+      "office": "HNX",
+      "periods": [
+        {
+          "name": "Overnight",
+          "pop": 0,
+          "short": "Clear",
+          "tempF": 8
+        },
+        {
+          "name": "Saturday",
+          "pop": 0,
+          "short": "Sunny",
+          "tempF": 27
+        },
+        {
+          "name": "Saturday Night",
+          "pop": 0,
+          "short": "Mostly Cloudy",
+          "tempF": 12
+        },
+        {
+          "name": "Sunday",
+          "pop": 3,
+          "short": "Mostly Sunny",
+          "tempF": 25
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 3,
+          "short": "Partly Cloudy",
+          "tempF": 9
+        },
+        {
+          "name": "Monday",
+          "pop": 1,
+          "short": "Sunny",
+          "tempF": 23
+        },
+        {
+          "name": "Monday Night",
+          "pop": 0,
+          "short": "Clear",
+          "tempF": 11
+        },
+        {
+          "name": "Tuesday",
+          "pop": 0,
+          "short": "Sunny",
+          "tempF": 30
+        },
+        {
+          "name": "Tuesday Night",
+          "pop": 0,
+          "short": "Mostly Clear",
+          "tempF": 18
+        },
+        {
+          "name": "Wednesday",
+          "pop": 0,
+          "short": "Sunny",
+          "tempF": 37
+        }
+      ]
+    },
+    {
+      "label": "Breckenridge, CO",
+      "lat": 39.481,
+      "lon": -106.038,
+      "office": "BOU",
+      "periods": [
+        {
+          "name": "Overnight",
+          "pop": 63,
+          "short": "Snow Showers Likely",
+          "tempF": 19
+        },
+        {
+          "name": "Saturday",
+          "pop": 71,
+          "short": "Snow Showers Likely",
+          "tempF": 27
+        },
+        {
+          "name": "Saturday Night",
+          "pop": 71,
+          "short": "Light Snow Likely",
+          "tempF": 10
+        },
+        {
+          "name": "Sunday",
+          "pop": 55,
+          "short": "Light Snow Likely",
+          "tempF": 24
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 10,
+          "short": "Partly Cloudy",
+          "tempF": 3
+        },
+        {
+          "name": "Monday",
+          "pop": 5,
+          "short": "Sunny",
+          "tempF": 30
+        },
+        {
+          "name": "Monday Night",
+          "pop": 5,
+          "short": "Mostly Clear",
+          "tempF": 2
+        },
+        {
+          "name": "Tuesday",
+          "pop": 5,
+          "short": "Sunny",
+          "tempF": 28
+        },
+        {
+          "name": "Tuesday Night",
+          "pop": 11,
+          "short": "Mostly Clear",
+          "tempF": 2
+        },
+        {
+          "name": "Wednesday",
+          "pop": 17,
+          "short": "Mostly Sunny then Slight Chance Light Snow",
+          "tempF": 30
+        }
+      ]
+    },
+    {
+      "label": "Alta, UT",
+      "lat": 40.588,
+      "lon": -111.639,
+      "office": "SLC",
+      "periods": [
+        {
+          "name": "Overnight",
+          "pop": 61,
+          "short": "Light Snow Likely",
+          "tempF": 15
+        },
+        {
+          "name": "Saturday",
+          "pop": 90,
+          "short": "Snow",
+          "tempF": 24
+        },
+        {
+          "name": "Saturday Night",
+          "pop": 61,
+          "short": "Light Snow Likely then Mostly Cloudy",
+          "tempF": 14
+        },
+        {
+          "name": "Sunday",
+          "pop": 0,
+          "short": "Sunny",
+          "tempF": 22
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 1,
+          "short": "Mostly Clear",
+          "tempF": 11
+        },
+        {
+          "name": "Monday",
+          "pop": 8,
+          "short": "Mostly Sunny",
+          "tempF": 21
+        },
+        {
+          "name": "Monday Night",
+          "pop": 8,
+          "short": "Partly Cloudy",
+          "tempF": 10
+        },
+        {
+          "name": "Tuesday",
+          "pop": 2,
+          "short": "Mostly Sunny",
+          "tempF": 20
+        },
+        {
+          "name": "Tuesday Night",
+          "pop": 5,
+          "short": "Partly Cloudy",
+          "tempF": 12
+        },
+        {
+          "name": "Wednesday",
+          "pop": 5,
+          "short": "Mostly Sunny",
+          "tempF": 25
+        }
+      ]
+    },
+    {
+      "label": "Stowe, VT",
+      "lat": 44.539,
+      "lon": -72.785,
+      "office": "BTV",
+      "periods": [
+        {
+          "name": "Today",
+          "pop": 92,
+          "short": "Light Rain",
+          "tempF": 44
+        },
+        {
+          "name": "Tonight",
+          "pop": 0,
+          "short": "Mostly Cloudy",
+          "tempF": 20
+        },
+        {
+          "name": "Sunday",
+          "pop": 11,
+          "short": "Partly Sunny",
+          "tempF": 32
+        },
+        {
+          "name": "Sunday Night",
+          "pop": 100,
+          "short": "Freezing Rain",
+          "tempF": 28
+        },
+        {
+          "name": "Monday",
+          "pop": 100,
+          "short": "Light Rain then Chance Rain And Snow",
+          "tempF": 44
+        },
+        {
+          "name": "Monday Night",
+          "pop": 42,
+          "short": "Chance Light Snow then Mostly Cloudy",
+          "tempF": 20
+        },
+        {
+          "name": "Tuesday",
+          "pop": 1,
+          "short": "Mostly Sunny",
+          "tempF": 26
+        },
+        {
+          "name": "Tuesday Night",
+          "pop": 7,
+          "short": "Partly Cloudy",
+          "tempF": 24
+        },
+        {
+          "name": "Wednesday",
+          "pop": 7,
+          "short": "Partly Sunny",
+          "tempF": 31
+        },
+        {
+          "name": "Wednesday Night",
+          "pop": 3,
+          "short": "Partly Cloudy",
+          "tempF": 24
+        }
+      ]
+    }
+  ]
+}
