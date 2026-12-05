@@ -1,17 +1,17 @@
 {
-  "collectedAt": "2026-12-05T12:32:29Z",
+  "collectedAt": "2026-12-05T18:29:11Z",
   "resorts": {
     "banff-sunshine": {
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Banff",
-      "issuedAt": "2026-12-05T11:00:00Z",
+      "issuedAt": "2026-12-05T17:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Sunny",
-          "detail": "Sunny. Wind up to 15 km/h. High minus 1. Wind chill minus 12 this morning and minus 5 this afternoon.",
+          "detail": "Sunny. Wind up to 15 km/h. High minus 1. Wind chill minus 12 this morning and minus 6 this afternoon.",
           "temperature": -1,
           "unit": "C",
           "precipitation": null,
@@ -143,13 +143,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kelowna",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Periods of drizzle",
-          "detail": "Cloudy. 30 percent chance of drizzle this morning. Becoming a mix of sun and cloud this afternoon. Snow level near valley bottom. Fog patches dissipating this morning. Temperature steady near plus 3.",
+          "summary": "A mix of sun and cloud",
+          "detail": "A mix of sun and cloud. Temperature steady near plus 3. UV index 1 or low.",
           "temperature": 3,
           "unit": "C",
           "precipitation": null,
@@ -281,13 +281,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Sparwood",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Mainly cloudy",
-          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. Fog patches dissipating this morning. Wind up to 15 km/h. Temperature steady near minus 1. Wind chill near minus 5.",
+          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. Wind up to 15 km/h. Temperature steady near minus 1. Wind chill minus 5 this afternoon.",
           "temperature": -1,
           "unit": "C",
           "precipitation": null,
@@ -419,13 +419,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kootenay (National Park)",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Mainly cloudy",
-          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. Wind becoming west 20 km/h this morning. High minus 4. Wind chill near minus 15.",
+          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. Wind becoming west 20 km/h early this afternoon. High minus 4. Wind chill minus 9 this morning and minus 15 this afternoon.",
           "temperature": -4,
           "unit": "C",
           "precipitation": null,
@@ -557,13 +557,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Jasper",
-      "issuedAt": "2026-12-05T11:00:00Z",
+      "issuedAt": "2026-12-05T17:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Mainly sunny",
-          "detail": "Sunny. Becoming a mix of sun and cloud near noon. Wind up to 15 km/h. High plus 1. Wind chill minus 10 this morning.",
+          "detail": "A mix of sun and cloud. Wind up to 15 km/h. High plus 1. Wind chill minus 8 this morning.",
           "temperature": 1,
           "unit": "C",
           "precipitation": null,
@@ -695,23 +695,23 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Montmagny",
-      "issuedAt": "2026-12-05T10:00:00Z",
+      "issuedAt": "2026-12-05T16:30:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Snow",
-          "detail": "Snow ending this afternoon then clearing. Amount 5 cm. Wind becoming north 20 km/h this afternoon. High plus 2.",
+          "detail": "Snow ending this afternoon then cloudy. Fog patches. Wind becoming north 20 km/h this afternoon. High plus 2.",
           "temperature": 2,
           "unit": "C",
           "precipitation": null,
-          "wind": "10 km/h VR"
+          "wind": "15 km/h NE"
         },
         {
           "name": "Tonight",
           "daytime": false,
-          "summary": "Clear",
-          "detail": "Clear. Wind north 20 km/h becoming light late this evening. Low minus 4. Wind chill minus 9 overnight.",
+          "summary": "Clearing",
+          "detail": "Clearing early this evening. Wind north 20 km/h becoming light late this evening. Low minus 4. Wind chill minus 9 overnight.",
           "temperature": -4,
           "unit": "C",
           "precipitation": null,
@@ -833,13 +833,13 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Revelstoke",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Periods of drizzle",
-          "detail": "Cloudy. 30 percent chance of drizzle this morning. Fog patches dissipating this morning. High plus 3.",
+          "detail": "Mainly cloudy. 40 percent chance of drizzle early this afternoon. Risk of freezing drizzle near noon. High plus 3.",
           "temperature": 3,
           "unit": "C",
           "precipitation": null,
@@ -971,14 +971,14 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Kamloops",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
           "summary": "Mainly cloudy",
-          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. Fog patches dissipating this morning. Temperature steady near plus 3.",
-          "temperature": 3,
+          "detail": "Cloudy. Becoming a mix of sun and cloud this afternoon. High plus 5.",
+          "temperature": 5,
           "unit": "C",
           "precipitation": null,
           "wind": "15 km/h SE"
@@ -1109,14 +1109,14 @@
       "status": "snapshot",
       "source": "Environment and Climate Change Canada",
       "sourceLocation": "Whistler",
-      "issuedAt": "2026-12-05T12:00:00Z",
+      "issuedAt": "2026-12-05T18:00:00Z",
       "periods": [
         {
           "name": "Today",
           "daytime": true,
-          "summary": "Chance of rain showers or wet flurries",
-          "detail": "Cloudy. 30 percent chance of drizzle early this morning. 30 percent chance of rain showers or wet flurries this afternoon. Fog patches dissipating this morning. Temperature steady near plus 2.",
-          "temperature": 2,
+          "summary": "Mainly cloudy",
+          "detail": "Mainly cloudy. High plus 3.",
+          "temperature": 3,
           "unit": "C",
           "precipitation": null,
           "wind": ""
@@ -1125,8 +1125,8 @@
           "name": "Tonight",
           "daytime": false,
           "summary": "Partly cloudy",
-          "detail": "Partly cloudy. Low minus 2.",
-          "temperature": -2,
+          "detail": "Partly cloudy. Low minus 1.",
+          "temperature": -1,
           "unit": "C",
           "precipitation": null,
           "wind": ""
